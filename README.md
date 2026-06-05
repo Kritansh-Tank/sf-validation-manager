@@ -139,6 +139,9 @@ sequenceDiagram
 
 ```
 ASE Assignment/
+├── assets/
+│   ├── login.png                        # Login page screenshot
+│   └── dashboard.png                  # Dashboard screenshot
 ├── backend/
 │   ├── server.js          # Express server — OAuth, API routes
 │   ├── package.json
@@ -157,8 +160,10 @@ ASE Assignment/
 │   ├── vite.config.js                   # Dev proxy → backend:3000
 │   ├── vercel.json                      # SPA routing for Vercel
 │   └── .env                            # VITE_API_URL (empty in dev)
+│   └── .gitignore
 ├── render.yaml                          # Render deployment config
-└── README.md
+├── README.md
+└── LICENSE.md
 ```
 
 ---
